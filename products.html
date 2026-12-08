@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Nurestaa Lifecare</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sticky navigation bar -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand">Nurestaa Lifecare</a>
+            <button type="button" id="menu-button" class="menu-button">Menu</button>
+            <nav>
+                <ul id="nav-links" class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <div class="container">
+                <h1>Our products</h1>
+                <p>Injectables for hospitals and clinics. Prices are MRP per vial or ampoule, inclusive of all taxes.</p>
+            </div>
+        </section>
+
+        <!-- Filter buttons and product grid -->
+        <section class="section">
+            <div class="container">
+                <h2>Product catalog</h2>
+                <div class="filter-bar" id="filter-bar">
+                    <button type="button" id="all" class="filter-button active">All</button>
+                    <button type="button" id="antibiotics" class="filter-button">Antibiotics</button>
+                    <button type="button" id="gastro" class="filter-button">Gastro</button>
+                    <button type="button" id="steroids" class="filter-button">Steroids</button>
+                    <button type="button" id="other" class="filter-button">Other</button>
+                </div>
+
+                <div class="grid" id="product-grid">
+                    <article class="product-card antibiotics">
+                        <img src="images/cefesta.webp" alt="Cefesta injection box">
+                        <h3>Cefesta</h3>
+                        <p>Ceftriaxone for Inj. I.P.</p>
+                        <p><span class="bold">1 gm</span> | MRP: ₹66.64</p>
+                        <a href="#quote-form" class="button quote-button">Request a quote</a>
+                    </article>
+                    <article class="product-card antibiotics">
+                        <img src="images/cefesta-sb.webp" alt="Cefesta-SB injection box">
+                        <h3>Cefesta-SB</h3>
+                        <p>Ceftriaxone 1gm + Sulbactam 500 mg Inj. I.P.</p>
+                        <p><span class="bold">1.5 gm</span> | MRP: ₹399.00</p>
+                        <a href="#quote-form" class="button quote-button">Request a quote</a>
+                    </article>
+                    <article class="product-card antibiotics">
+                        <img src="images/cefesta-tz.webp" alt="Cefesta-TZ injection box">
+                        <h3>Cefesta-TZ</h3>
+                        <p>Ceftriaxone 1gm + Tazobactam 125 mg Inj. I.P.</p>
+                        <p><span class="bold">1.125 gm</span> | MRP: ₹499.00</p>
+                        <a href="#quote-form" class="button quote-button">Request a quote</a>
+                    </article>
+                    <article class="product-card antibiotics">
+                        <img src="images/nurocef-sb.webp" alt="Nurocef SB injection box">
+                        <h3>Nurocef SB</h3>
+                        <p>Cefoperazone 1gm + Sulbactam 500mg Inj I.P.</p>
+                        <p><span class="bold">1.5 gm</span> | MRP: ₹990.00</p>
+                        <a href="#quote-form" class="button quote-button">Request a quote</a>
+                    </article>
+                    <article class="product-card antibiotics">
+                        <img src="images/nuropenem.webp" alt="Nuropenem injection box">
+                        <h3>Nuropenem</h3>
+                        <p>Meropenem for Inj I.P.</p>
+                        <p><span class="bold">1 gm</span> | MRP: ₹1,017.79</p>
+                        <a href="#quote-form" class="button quote-button">Request a quote</a>
+                    </article>
+                    <article class="product-card antibiotics">
+                        <img src="images/nuropenem-sb.webp" alt="Nuropenem SB injection box">
+                        <h3>Nuropenem SB</h3>
+                        <p>Meropenem 1gm + Sulbactam 500mg for Inj I.P.</p>
+                        <p><span class="bold">1.5 gm</span> | MRP: ₹5,900.00</p>
+                        <a href="#quote-form" class="button quote-button">Request a quote</a>
+                    </article>
+                    <article class="product-card antibiotics">
+                        <img src="images/clavesta-1-2.webp" alt="Clavesta 1.2 injection box">
+                        <h3>Clavesta 1.2</h3>
+                        <p>Amoxycillin Sodium IP 1000 mg + Potassium Clavulanate 200 mg for Inj I.P.</p>
+                        <p><span class="bold">1.2 gm</span> | MRP: ₹151.53</p>
+                        <a href="#quote-form" class="button quote-button">Request a quote</a>
+                    </article>
+                    <article class="product-card antibiotics">
+                        <img src="images/nurotaz-4-5.webp" alt="Nurotaz 4.5 injection box">
+                        <h3>Nurotaz 4.5</h3>
+                        <p>Piperacillin 4gm + Tazobactam 500mg for Inj I.P.</p>
+                        <p><span class="bold">4.5 gm</span> | MRP: ₹426.68</p>
+                        <a href="#quote-form" class="button quote-button">Request a quote</a>
+                    </article>
+                    <article class="product-card antibiotics">
+                        <img src="images/astamik-500.webp" alt="Astamik 500 injection box">
+                        <h3>Astamik 500</h3>
+                        <p>Amikacin 500 mg Inj I.P.</p>
+                        <p><span class="bold">2 ml</span> | MRP: ₹116.40</p>
+                        <a href="#quote-form" class="button quote-button">Request a quote</a>
+                    </article>
+                    <article class="product-card gastro">
+                        <img src="images/nuropan.webp" alt="Nuropan injection box">
+                        <h3>Nuropan</h3>
+                        <p>Pantoprazole for Inj I.P.</p>
+                        <p><span class="bold">40 mg</span> | MRP: ₹54.24</p>
+                        <a href="#quote-form" class="button quote-button">Request a quote</a>
+                    </article>
+                    <article class="product-card gastro">
+                        <img src="images/ranistra.webp" alt="Ranistra injection box">
+                        <h3>Ranistra</h3>
+                        <p>Ranitidine Hydrochloride 25mg/ml Inj</p>
+                        <p><span class="bold">2 ml</span> | MRP: ₹7.00</p>
+                        <a href="#quote-form" class="button quote-button">Request a quote</a>
+                    </article>
+                    <article class="product-card gastro">
+                        <img src="images/ondastra.webp" alt="Ondastra injection box">
+                        <h3>Ondastra</h3>
+                        <p>Ondansetron Injection 2mg/ml Inj.</p>
+                        <p><span class="bold">2 ml</span> | MRP: ₹12.70</p>
+                        <a href="#quote-form" class="button quote-button">Request a quote</a>
+                    </article>
+                    <article class="product-card steroids">
+                        <img src="images/nurocort.webp" alt="Nurocort injection box">
+                        <h3>Nurocort</h3>
+                        <p>Hydrocortisone Sodium Succinate Inj. I.P.</p>
+                        <p><span class="bold">100 mg</span> | MRP: ₹48.16</p>
+                        <a href="#quote-form" class="button quote-button">Request a quote</a>
+                    </article>
+                    <article class="product-card steroids">
+                        <img src="images/dexastra.webp" alt="Dexastra injection box">
+                        <h3>Dexastra</h3>
+                        <p>Dexamethasone Sodium Phosphate Inj I.P 4mg</p>
+                        <p><span class="bold">2 ml</span> | MRP: ₹10.80</p>
+                        <a href="#quote-form" class="button quote-button">Request a quote</a>
+                    </article>
+                    <article class="product-card other">
+                        <img src="images/diclostra-aq.webp" alt="Diclostra AQ injection box">
+                        <h3>Diclostra AQ</h3>
+                        <p>Diclofenac Sodium AQ 75 mg/ml Inj.</p>
+                        <p><span class="bold">1 ml</span> | MRP: ₹44.50</p>
+                        <a href="#quote-form" class="button quote-button">Request a quote</a>
+                    </article>
+                    <article class="product-card other">
+                        <img src="images/furostra.webp" alt="Furostra injection box">
+                        <h3>Furostra</h3>
+                        <p>Frusemide 10 mg/ml Inj</p>
+                        <p><span class="bold">2 ml</span> | MRP: ₹6.38</p>
+                        <a href="#quote-form" class="button quote-button">Request a quote</a>
+                    </article>
+                    <article class="product-card other">
+                        <img src="images/tranestra.webp" alt="Tranestra injection box">
+                        <h3>Tranestra</h3>
+                        <p>Tranexamic Acid 500 mg Inj</p>
+                        <p><span class="bold">5 ml</span> | MRP: ₹73.20</p>
+                        <a href="#quote-form" class="button quote-button">Request a quote</a>
+                    </article>
+                    <article class="product-card other">
+                        <img src="images/tropstra.webp" alt="Tropstra injection box">
+                        <h3>Tropstra</h3>
+                        <p>Atropine Sulphate 0.6 mg/ml Inj</p>
+                        <p><span class="bold">1 ml</span> | MRP: ₹7.32</p>
+                        <a href="#quote-form" class="button quote-button">Request a quote</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Coming soon -->
+        <section class="section section-white">
+            <div class="container">
+                <h2>Coming soon</h2>
+                <ul class="soon-list">
+                    <li>Acyclovir Inj 250 mg</li>
+                    <li>Cefepime Injection 1gm</li>
+                    <li>Ceftriaxone Inj 2 gm</li>
+                    <li>Clindamycin 300mg/2ml</li>
+                    <li>Esomeprazole Sodium 40mg</li>
+                    <li>Heparin Inj 5000 IU</li>
+                    <li>Imipenem + Cilastatin</li>
+                    <li>Levetiracetam Inj</li>
+                    <li>Rabeprazole Inj 20 mg</li>
+                    <li>Teicoplanin Inj 200 mg</li>
+                    <li>Tigecycline 50 mg</li>
+                    <li>Vancomycin HCl 1000 mg</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Quote form (the quote buttons fill in the message) -->
+        <section class="section">
+            <div class="container">
+                <h2>Request a quote</h2>
+                <form action="mailto:info@nurestaa.com" id="quote-form" class="form">
+                    <label for="quote-email">Your email</label>
+                    <input type="email" id="quote-email" name="cc" required>
+
+                    <label for="quote-message">Message</label>
+                    <input type="text" id="quote-message" name="body" required minlength="5">
+
+                    <button type="submit" class="button">Send quote request</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p><span class="bold">Nurestaa Lifecare Pvt. Ltd.</span> | Nurturing Health, Enriching Lives</p>
+            <p>Email: <a href="mailto:info@nurestaa.com">info@nurestaa.com</a></p>
+            <p>Registered Office: A-83, Ground Floor, Wazirpur Group Industrial Area, New Delhi - 110052</p>
+            <p>&copy; 2026 Nurestaa Lifecare Pvt. Ltd.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

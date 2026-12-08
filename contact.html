@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Nurestaa Lifecare</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sticky navigation bar -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand">Nurestaa Lifecare</a>
+            <button type="button" id="menu-button" class="menu-button">Menu</button>
+            <nav>
+                <ul id="nav-links" class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-title">
+            <div class="container">
+                <h1>Contact us</h1>
+                <p>Call us or send an inquiry. We reply as soon as we can.</p>
+            </div>
+        </section>
+
+        <!-- Office details -->
+        <section class="section">
+            <div class="container">
+                <h2>Our offices</h2>
+                <div class="grid">
+                    <div class="card">
+                        <h3>Registered Office (Delhi)</h3>
+                        <p>A-83, Ground Floor, Wazirpur Group Industrial Area, New Delhi - 110052</p>
+                        <p>Phone: <a href="tel:01146073496">011-46073496</a></p>
+                        <p><a href="https://www.google.com/maps/search/?api=1&query=Wazirpur+Group+Industrial+Area+New+Delhi+110052">View on map</a></p>
+                    </div>
+                    <div class="card">
+                        <h3>Corporate Office (Bangalore)</h3>
+                        <p>#198 CMH Road, 2nd Floor, Suite No 3749, Indiranagar, Bangalore, Karnataka - 560038</p>
+                        <p>Phone: <a href="tel:08025043135">080-25043135</a></p>
+                        <p><a href="https://www.google.com/maps/search/?api=1&query=CMH+Road+Indiranagar+Bangalore+560038">View on map</a></p>
+                    </div>
+                    <div class="card">
+                        <h3>Email and hours</h3>
+                        <p>Email: <a href="mailto:info@nurestaa.com">info@nurestaa.com</a></p>
+                        <p>Opening hours: Monday to Saturday, 9:30 am to 6:30 pm</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Inquiry form -->
+        <section class="section section-white">
+            <div class="container">
+                <h2>Send an inquiry</h2>
+                <form action="mailto:info@nurestaa.com" id="contact-form" class="form">
+                    <label for="contact-email">Your email</label>
+                    <input type="email" id="contact-email" name="cc" required>
+
+                    <label for="contact-message">Message</label>
+                    <input type="text" id="contact-message" name="body" required minlength="5">
+
+                    <button type="submit" class="button">Send inquiry</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p><span class="bold">Nurestaa Lifecare Pvt. Ltd.</span> | Nurturing Health, Enriching Lives</p>
+            <p>Email: <a href="mailto:info@nurestaa.com">info@nurestaa.com</a></p>
+            <p>Registered Office: A-83, Ground Floor, Wazirpur Group Industrial Area, New Delhi - 110052</p>
+            <p>&copy; 2026 Nurestaa Lifecare Pvt. Ltd.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,397 @@
+/* COLOUR PALETTE (taken from the Nurestaa logo)
+   Main colour, navy blue:   #0D4A9A
+   Dark navy (navbar, footer, hero): #0A2F63
+   Accent colour, teal green: #0B7F6B
+   Light teal highlight:     #2EC4A5
+   Page background:          #F4F8FB
+   Card and white sections:  #FFFFFF
+   Body text:                #1F2A37
+   Borders:                  #D9E2EC
+*/
+
+* {
+    box-sizing: border-box;
+}
+
+img {
+    max-width: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #1F2A37;
+    background-color: #F4F8FB;
+}
+
+h1, h2, h3 {
+    font-family: 'Poppins', Arial, sans-serif;
+    color: #0A2F63;
+    line-height: 1.25;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 24px;
+}
+
+h3 {
+    font-size: 18px;
+}
+
+a {
+    color: #0D4A9A;
+}
+
+/* Page width and spacing */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section {
+    padding: 40px 0;
+}
+
+.section-white {
+    background-color: #FFFFFF;
+}
+
+.intro {
+    max-width: 430px;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+/* Navbar (sticky) */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: #0A2F63;
+}
+
+.nav-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.brand {
+    color: #FFFFFF;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.menu-button {
+    padding: 12px 18px;
+    background-color: #0B7F6B;
+    color: #FFFFFF;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+nav {
+    width: 100%;
+}
+
+/* Menu is hidden on mobile until the button adds the class "open" */
+.nav-links {
+    display: none;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links.open {
+    display: flex;
+    flex-direction: column;
+}
+
+.nav-links a {
+    display: block;
+    padding: 12px 10px;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-bottom: 3px solid #0A2F63;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    border-bottom-color: #2EC4A5;
+}
+
+/* Buttons */
+.button {
+    display: inline-block;
+    padding: 14px 24px;
+    background-color: #0B7F6B;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #0D4A9A;
+}
+
+.button-light {
+    background-color: #FFFFFF;
+    color: #0A2F63;
+}
+
+.button-light:hover {
+    background-color: #2EC4A5;
+    color: #0A2F63;
+}
+
+.button-outline {
+    background-color: #FFFFFF;
+    color: #0D4A9A;
+    border: 2px solid #0D4A9A;
+}
+
+.button-outline:hover {
+    background-color: #0D4A9A;
+    color: #FFFFFF;
+}
+
+/* Hero and page titles */
+.hero {
+    padding: 48px 0;
+    background-color: #0A2F63;
+    color: #FFFFFF;
+}
+
+.hero h1 {
+    margin-top: 0;
+    color: #FFFFFF;
+}
+
+.hero-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.hero-buttons .button {
+    margin: 0 10px 10px 0;
+}
+
+.hero-logo {
+    padding: 16px;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+}
+
+.hero-logo img {
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.page-title {
+    padding: 32px 0;
+    background-color: #0D4A9A;
+    color: #FFFFFF;
+}
+
+.page-title h1 {
+    margin: 0 0 8px 0;
+    color: #FFFFFF;
+}
+
+.page-title p {
+    margin: 0;
+}
+
+/* Cards and grids */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.card, .product-card {
+    padding: 20px;
+    background-color: #FFFFFF;
+    border: 1px solid #D9E2EC;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #D9E2EC;
+    transition: box-shadow 0.3s, border-color 0.3s;
+}
+
+.card:hover, .product-card:hover {
+    border-color: #0B7F6B;
+    box-shadow: 0 6px 16px #B8C7D6;
+}
+
+.card h3, .product-card h3 {
+    margin: 10px 0 6px 0;
+}
+
+.card p, .product-card p {
+    margin: 6px 0;
+}
+
+.product-card img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+.product-card .button {
+    margin-top: 10px;
+}
+
+/* Hidden by the filter buttons in script.js */
+.hidden {
+    display: none;
+}
+
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.filter-button {
+    padding: 12px 18px;
+    background-color: #FFFFFF;
+    color: #0D4A9A;
+    font-size: 16px;
+    border: 2px solid #0D4A9A;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.filter-button:hover, .filter-button.active {
+    background-color: #0D4A9A;
+    color: #FFFFFF;
+}
+
+.soon-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.badges {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+}
+
+/* Call to action band */
+.cta-band {
+    padding: 40px 0;
+    background-color: #0D4A9A;
+    text-align: center;
+}
+
+.cta-band h2 {
+    color: #FFFFFF;
+}
+
+/* Forms */
+.form {
+    max-width: 520px;
+    padding: 20px;
+    background-color: #FFFFFF;
+    border: 1px solid #D9E2EC;
+    border-radius: 10px;
+}
+
+.form label {
+    display: block;
+    margin-top: 14px;
+    font-weight: bold;
+}
+
+.form input {
+    display: block;
+    width: 100%;
+    margin-top: 6px;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #9FB3C8;
+    border-radius: 6px;
+}
+
+.form .button {
+    margin-top: 20px;
+}
+
+/* Footer */
+.footer {
+    padding: 30px 0;
+    background-color: #0A2F63;
+    color: #FFFFFF;
+}
+
+.footer p {
+    margin: 6px 0;
+}
+
+.footer a {
+    color: #2EC4A5;
+}
+
+/* Tablet and desktop (mobile-first: these rules apply from 768px up) */
+@media (min-width: 768px) {
+    h1 {
+        font-size: 46px;
+    }
+
+    .menu-button {
+        display: none;
+    }
+
+    nav {
+        width: auto;
+    }
+
+    .nav-links, .nav-links.open {
+        display: flex;
+        flex-direction: row;
+    }
+
+    .hero-inner {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .hero-text {
+        flex: 2;
+    }
+
+    .hero-logo {
+        flex: 1;
+    }
+}
